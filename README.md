@@ -1,5 +1,9 @@
 # scPerformer — Research Companion
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25836795.svg)](https://doi.org/10.5281/zenodo.25836795)
+
+**Archived software release:** [v1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25836795)
+
 Executable research code and experimental workflows accompanying the conference paper **scPerformer-Based Deep Clustering of Single Cell RNA Sequencing Data** by Parisa Ahmadi, Naser Elmi, Kaveh Kavousi and Babak Majidi (ICSPIS, 2024).
 
 [Read the paper at IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/10931102/) · [DOI](https://doi.org/10.1109/ICSPIS65223.2024.10931102)
@@ -73,7 +77,11 @@ The historical source is retained to preserve provenance. Its attention implemen
 
 ## Citation
 
-If you use this code, please cite the associated publication:
+If you use this code, cite the archived software release and the associated publication.
+
+Ahmadi, P. (2026). *scPerformer: Research Companion for Single-Cell RNA Sequencing* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25836795
+
+Associated conference paper:
 
 ```bibtex
 @inproceedings{ahmadi2024scperformer,
