@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated conference paper."
+title: "scPerformer"
+authors:
+  - family-names: Ahmadi
+    given-names: Parisa
+preferred-citation:
+  type: conference-paper
+  title: "scPerformer-Based Deep Clustering of Single Cell RNA Sequencing Data"
+  authors:
+    - family-names: Ahmadi
+      given-names: Parisa
+    - family-names: Elmi
+      given-names: Naser
+    - family-names: Kavousi
+      given-names: Kaveh
+    - family-names: Majidi
+      given-names: Babak
+  conference:
+    name: "2024 10th International Conference on Signal Processing and Intelligent Systems (ICSPIS)"
+  year: 2024
+  start: 160
+  end: 165
+  doi: "10.1109/ICSPIS65223.2024.10931102"

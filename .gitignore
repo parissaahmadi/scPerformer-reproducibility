@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.h5ad
+*.h5
+*.joblib
+*.npy
+*.zip
+*.log
+*_run/
+*_output/
