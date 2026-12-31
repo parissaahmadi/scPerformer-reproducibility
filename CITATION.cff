@@ -9,12 +9,14 @@ license: Apache-2.0
 authors:
   - family-names: Ahmadi
     given-names: Parisa
+    orcid: "https://orcid.org/0009-0004-3475-2443"
 preferred-citation:
   type: conference-paper
   title: "scPerformer-Based Deep Clustering of Single Cell RNA Sequencing Data"
   authors:
     - family-names: Ahmadi
       given-names: Parisa
+      orcid: "https://orcid.org/0009-0004-3475-2443"
     - family-names: Elmi
       given-names: Naser
     - family-names: Kavousi
